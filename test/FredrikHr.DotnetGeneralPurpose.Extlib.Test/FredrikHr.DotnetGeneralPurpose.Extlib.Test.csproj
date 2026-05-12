@@ -11,7 +11,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\FredrikHr.DotnetGeneralPurpose.Extlib.Prototype\FredrikHr.DotnetGeneralPurpose.Extlib.Prototype.csproj" />
     <PackageReference Include="Microsoft.Extensions.Configuration">
-      <Version>8.0.0</Version>
+      <Version>10.0.8</Version>
     </PackageReference>
   </ItemGroup>
 
